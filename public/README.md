@@ -62,7 +62,7 @@ cp assets/images/icon.png public/apple-touch-icon.png
 ### 方法 3: 使用 AI 生成
 - [DALL-E](https://openai.com/dall-e-2)
 - [Midjourney](https://www.midjourney.com/)
-- [Stable Diffusion](https://stablediffusionweb.com/)
+- [Stable Diffusion](https://yeri.ai/)
 
 ## 🔄 临时占位图
 
